@@ -2,6 +2,13 @@
 
 Wikipédia du projet d'intégration Sensory Garden, Nous centralisons ici les différents README du projet. 
 
+## L'équipe Sensory Garden
+
+* [Simon Fauconnier](https://github.com/simon-fauconnier)
+* [Jonathan Goossens](https://github.com/JonGoo)
+* [Adrien Nini Pereira](https://github.com/AdrienNini)
+* [Benoit de Mahieu](https://github.com/Bendmh)
+
 ## Sensory Garden API
 
 Accessible via `https://api.sensorygarden.be/`

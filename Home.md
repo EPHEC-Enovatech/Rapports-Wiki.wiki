@@ -1,6 +1,6 @@
 # Sensory Garden
 
-Wikipédia du projet d'intégration Sensory Garden, Nous centralisons ici les différents README du projet. 
+Wikipédia du projet d'intégration Sensory Garden, nous centralisons ici les différents README du projet. 
 
 ## L'équipe Sensory Garden
 

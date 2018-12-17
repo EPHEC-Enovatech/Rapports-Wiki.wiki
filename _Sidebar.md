@@ -5,3 +5,4 @@
 2.3 [**Usage**](https://github.com/EPHEC-Enovatech/Rapports-Wiki/wiki/api-usage)<br>
 2.4 [**Testing**](https://github.com/EPHEC-Enovatech/Rapports-Wiki/wiki/api-test)<br>
 3. **Site Web** <br>
+4. [**Serveur Mail**](https://github.com/EPHEC-Enovatech/Rapports-Wiki/wiki/serveur-mail)<br>
